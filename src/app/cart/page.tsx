@@ -8,7 +8,8 @@ import { motion, AnimatePresence } from "framer-motion";
 export default function CartPage() {
   const { cart, removeFromCart, updateQuantity } = useCart();
 
-  const subtotal = cart.reduce((acc, item) => acc + (item.price * (item.quantity || 1)), 0);
+  // TO'G'IRLANDI: acc va item uchun : any tipi berildi
+  const subtotal = cart.reduce((acc: any, item: any) => acc + (item.price * (item.quantity || 1)), 0);
   const delivery = subtotal > 500000 || subtotal === 0 ? 0 : 30000;
   const total = subtotal + delivery;
 
@@ -45,7 +46,7 @@ export default function CartPage() {
             {/* Mahsulotlar ro'yxati */}
             <div className="lg:col-span-2 space-y-4">
               <AnimatePresence mode="popLayout">
-                {cart.map((item) => (
+                {cart.map((item: any) => (
                   <motion.div
                     key={item.id}
                     layout
@@ -83,7 +84,6 @@ export default function CartPage() {
                           </button>
                         </div>
 
-                        {/* DELETE TUGMASI */}
                         <button 
                           onClick={() => removeFromCart(item.id)}
                           className="text-stone-300 hover:text-red-500 p-2 hover:bg-red-50 rounded-xl transition-all"
