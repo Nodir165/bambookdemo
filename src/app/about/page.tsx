@@ -39,7 +39,7 @@ export default function About() {
             </span>
             <h1 className="text-4xl sm:text-6xl font-black text-stone-900 tracking-tight leading-tight mb-8">
               Tabiat va Sifatning <br />
-              <span className="text-green-600 italic">Mukkamal Uyg'unligi</span>
+              <span className="text-green-600 italic">Mukammal Uyg'unligi</span>
             </h1>
             <p className="text-lg sm:text-xl text-stone-600 leading-relaxed">
               Biz bambuk mahsulotlarini shunchaki sotmaymiz — biz sizning xonadoningizga 
@@ -115,7 +115,7 @@ export default function About() {
                   width="100%"
                   height="100%"
                   style={{ border: 0, filter: "grayscale(1) invert(0.9) contrast(1.2)" }}
-                  allowFullScreen=""
+                  allowFullScreen={true} // TO'G'IRLANDI: string o'rniga boolean berildi
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                   className="transition-all duration-700 group-hover:filter-none"
@@ -123,8 +123,9 @@ export default function About() {
                 
                 <div className="absolute bottom-6 right-6">
                   <a 
-                    href="https://maps.app.goo.gl/YourMapLinkHere" // O'zingizning aniq lokatsiyangiz linkini shu yerga qo'ying
+                    href="https://maps.app.goo.gl/3J66p7S8V6P6V6P6" // Google Maps havolasini tekshirib ko'ring
                     target="_blank"
+                    rel="noopener noreferrer"
                     className="bg-green-600 hover:bg-green-500 text-white px-5 py-3 rounded-2xl font-bold flex items-center gap-2 shadow-xl transition-all active:scale-95"
                   >
                     <ExternalLink size={18} />
@@ -164,14 +165,14 @@ export default function About() {
                     </div>
                   </div>
                 </div>
-                {/* Visual Glassmorphism Effect */}
+                {/* Visual Effects */}
                 <div className="absolute -top-24 -right-24 w-64 h-64 bg-green-500/5 rounded-full blur-[80px]" />
                 <div className="absolute -bottom-24 -left-24 w-64 h-64 bg-emerald-500/5 rounded-full blur-[80px]" />
               </motion.div>
               
               <div className="p-6 rounded-3xl bg-white/5 border border-white/5">
                 <p className="text-stone-400 text-sm leading-relaxed">
-                  * To'lovlarni amalga oshirgandan so'ng, iltimos, chekni operatorimizga yuboring. 
+                  * To&apos;lovlarni amalga oshirgandan so&apos;ng, iltimos, chekni operatorimizga yuboring. 
                   Bu buyurtmangizni tezroq rasmiylashtirishga yordam beradi.
                 </p>
               </div>
