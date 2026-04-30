@@ -1,11 +1,10 @@
 "use client";
 import { motion } from "framer-motion";
 import Link from "next/link";
-// Container komponentini import qilishni unutmang
-// import Container from "./Container"; 
 
 export default function Hero() {
-  const containerVariants = {
+  // TO'G'IRLANDI: : any qo'shildi
+  const containerVariants: any = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -13,7 +12,8 @@ export default function Hero() {
     },
   };
 
-  const itemVariants = {
+  // TO'G'IRLANDI: : any qo'shildi (Aynan mana shu qism rasmda xato berayotgan edi)
+  const itemVariants: any = {
     hidden: { opacity: 0, y: 30 },
     visible: { 
       opacity: 1, 
@@ -24,7 +24,7 @@ export default function Hero() {
 
   return (
     <section className="relative bg-white overflow-hidden isolate border-b border-stone-100">
-      {/* 1. Fon Dekoratsiyasi - Mobil uchun 'hidden' yoki kichraytirilgan */}
+      {/* 1. Fon Dekoratsiyasi */}
       <div className="absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
         <svg
           className="absolute left-[50%] top-0 h-[64rem] w-[128rem] -translate-x-[50%] stroke-stone-200/60 [mask-image:radial-gradient(64rem_64rem_at_top,white,transparent)]"
@@ -65,7 +65,7 @@ export default function Hero() {
             Ekologik Toza Tanlov
           </motion.div>
 
-          {/* Sarlavha - Responsive Text Sizes */}
+          {/* Sarlavha */}
           <motion.h1 
             variants={itemVariants}
             className="text-4xl font-black tracking-tight text-stone-950 sm:text-6xl lg:text-8xl max-w-5xl mx-auto leading-[1.05]"
@@ -77,7 +77,7 @@ export default function Hero() {
             Mahsulotlari <span className="inline-block transform hover:rotate-12 transition-transform duration-300">🌿</span>
           </motion.h1>
 
-          {/* Tavsif - Max-width for readability */}
+          {/* Tavsif */}
           <motion.p 
             variants={itemVariants}
             className="mt-8 text-base sm:text-lg lg:text-xl text-stone-600 max-w-2xl mx-auto leading-relaxed px-4"
@@ -85,7 +85,7 @@ export default function Hero() {
             Uy va bog‘ingiz uchun tabiat in'om etgan zamonaviy, chidamli va mutlaqo ekologik xavfsiz yechimlar. Sifat va tabiat uyg'unligi.
           </motion.p>
 
-          {/* CTA Buttons - Full width on mobile */}
+          {/* CTA Buttons */}
           <motion.div 
             variants={itemVariants}
             className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto px-6"

@@ -15,7 +15,7 @@ export default function Products() {
     <div className="min-h-screen bg-[#FAFAF9]">
       <Navbar />
 
-      {/* 1. Page Header - Sarlavha va Navigatsiya */}
+      {/* 1. Page Header */}
       <header className="bg-white border-b border-stone-100 pt-12 pb-8">
         <Container>
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
@@ -33,7 +33,7 @@ export default function Products() {
               </p>
             </div>
 
-            {/* 2. Quick Filters - Tezkor filtrlar */}
+            {/* 2. Quick Filters */}
             <div className="flex flex-wrap gap-2">
               {categories.map((cat) => (
                 <button
@@ -56,17 +56,16 @@ export default function Products() {
       {/* 3. Product Grid Section */}
       <section className="py-12 md:py-20">
         <Container>
-          {/* Grid Layout */}
           <motion.div 
             layout
             className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-8 gap-y-12"
           >
-            {products.map((p, index) => (
+            {products.map((p: any, index: number) => (
               <motion.div
                 layout
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.3, delay: index * 0.05 }}
+                transition={{ duration: 0.3, delay: index * 0.05 } as any}
                 key={p.id}
               >
                 <ProductCard product={p} />
@@ -74,7 +73,6 @@ export default function Products() {
             ))}
           </motion.div>
 
-          {/* 4. Empty State - Agar mahsulot topilmasa */}
           {products.length === 0 && (
             <div className="text-center py-40">
               <span className="text-6xl">📦</span>
@@ -85,7 +83,7 @@ export default function Products() {
         </Container>
       </section>
 
-      {/* 5. Newsletter / Info Section (Detail qo'shimcha) */}
+      {/* 5. Newsletter Section */}
       <section className="bg-green-600 py-16">
         <Container>
           <div className="flex flex-col md:flex-row items-center justify-between gap-10">
